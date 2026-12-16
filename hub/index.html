@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/alma-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <title>ALMA Hub</title>
+    <script type="module" src="/src/main.ts" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main" data-i18n="skip">Vai al contenuto</a>
+    <div id="app" class="shell">
+      <nav class="side" aria-label="Navigazione principale" data-i18n-aria="navMain">
+        <div class="brand">
+          <img src="/alma-mark.svg" alt="" width="32" height="32" />
+          <span>ALMA <strong>Hub</strong></span>
+        </div>
+        <ul class="nav" role="list">
+          <li><button class="nav-btn" data-view="home" aria-current="page"><i class="ico i-sparkles" aria-hidden="true"></i><span data-i18n="navHome">Moduli</span></button></li>
+          <li><button class="nav-btn" data-view="perf"><i class="ico i-cpu" aria-hidden="true"></i><span data-i18n="navPerf">Prestazioni</span></button></li>
+          <li><button class="nav-btn" data-view="settings"><i class="ico i-gauge" aria-hidden="true"></i><span data-i18n="navSettings">Impostazioni</span></button></li>
+          <li><button class="nav-btn" data-view="about"><i class="ico i-info" aria-hidden="true"></i><span data-i18n="navAbout">Crediti</span></button></li>
+        </ul>
+        <p class="side-foot"><i class="ico sm i-lock" aria-hidden="true"></i><span data-i18n="local">Tutto in locale · nessuna telemetria</span></p>
+      </nav>
+      <main id="main" tabindex="-1"></main>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

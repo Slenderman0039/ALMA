@@ -1,0 +1,9 @@
+node_modules/
+hub/dist/
+hub/src-tauri/target/
+hub/src-tauri/gen/
+hub/src-tauri/bin/
+__pycache__/
+.pytest_cache/
+.venv/
+*.key
