@@ -21,8 +21,8 @@ New modules and updates appear in ALMA Hub automatically when they are added to 
 
 | | |
 |---|---|
-| Operating system | Windows 10/11, 64-bit |
-| Launcher | about 13 MB; internet access is needed to install or update a module |
+| Operating system | Windows 10/11, 64-bit, or macOS 14 or later on Apple silicon (tested on macOS 26.6 with an M1) |
+| Launcher | about 13 MB (Windows) or 20 MB (Mac); internet access is needed to install or update a module |
 
 Each module has its own requirements, shown before you install it. For ALMA-EEG: 16 GB of memory, 18 GB of free disk space,
 about 10.5 GB of model files to download plus the Python packages and, recommended, an NVIDIA graphics card with 6 GB of memory or more. Without one it runs on the
@@ -30,11 +30,19 @@ processor, more slowly.
 
 ## Install
 
+### Windows
+
 1. Download `ALMA-Hub_1.0.2_x64-setup.exe` from the [Releases](../../releases) page (Windows 10/11, 64-bit) and check
    its SHA-256 against the `.sha256` file published with it.
 2. Run it. The installer is not code-signed yet, so Windows may show "Windows protected your PC" with an unknown publisher. If the
    SHA-256 matches, choose *More info → Run anyway*.
 3. Open ALMA Hub, follow the three first-run steps (language, hardware check, module) and pick the install folder.
+
+### Mac (Apple silicon)
+
+1. Download `ALMA-Hub_1.0.2_arm64.dmg` from the [Releases](../../releases) page.
+2. Open it and drag **ALMA Hub** to *Applications*. The app is signed with an Apple Developer ID and notarized by Apple.
+3. Open ALMA Hub and follow the same first-run steps. On a Mac, ALMA-EEG uses the graphics processor of the Apple chip; close other heavy applications if the computer has 16 GB of memory.
 
 ## How it works
 
